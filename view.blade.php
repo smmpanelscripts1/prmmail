@@ -12,8 +12,7 @@
         </div>
         <div class="box-body">
           <p class="text-muted" style="margin-top:0">
-            Hosting’den bağımsız opsiyonel mail. Varsayılan: <strong>SMTP relay</strong> (SES / SendGrid / Mailgun…).
-            Full inbound (docker-mailserver) V2.
+            SMTP relay ile giden e-posta ayarlarını yönetin.
           </p>
 
           <div class="prmmail-grid" style="margin-bottom:14px">
@@ -106,7 +105,7 @@
             <tbody id="mb-tbody"></tbody>
           </table>
           <p class="text-muted small">
-            Relay modunda mailbox kaydı panel envanteridir; gerçek IMAP/SMTP hesabı sağlayıcıda veya V2 full stack’te oluşur.
+            Relay modunda kayıtlar panel envanteridir.
           </p>
         </div>
       </div>

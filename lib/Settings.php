@@ -25,7 +25,7 @@ class Settings
                 'from_name' => 'Peto Mail',
             ],
             'full' => [
-                'note' => 'Inbound/full stack V2 — docker-mailserver compose ayrı.',
+                'note' => 'Gelen posta desteği yakında.',
                 'mx_host' => '',
                 'imap_host' => '',
                 'smtp_host' => '',
